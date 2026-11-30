@@ -46,11 +46,6 @@ Every layer in the UI is labelled real or estimated. That distinction is the poi
 
 Download index.html and open it. That is all. Or serve locally with: python3 -m http.server 8000
 
-## Deploy to GitHub Pages
-
-1. Push this repository.
-2. Settings -> Pages -> Source: Deploy from a branch -> main / root.
-3. The map is live at https://USERNAME.github.io/REPO/
 
 ## Licence
 
